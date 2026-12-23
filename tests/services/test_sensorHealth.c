@@ -38,7 +38,7 @@ Ensure(SensorHealth, goes_ok_after_enough_good_samples)
     assert_that(health.state, is_equal_to(K_GNC_HEALTH_OK));
 }
 
-Ensure(SensorHealth, goes_fault_after_enough_good_samples)
+Ensure(SensorHealth, init_goes_fault_after_enough_failures)
 {
     GNC_HealthCfg_t cfg = {3U, 2U};
     GNC_Health_t health = {K_GNC_HEALTH_INIT, 0U, 0U};
@@ -74,7 +74,7 @@ Ensure(SensorHealth, stays_ok_if_failures_not_consecutive)
     assert_that(health.state, is_equal_to(K_GNC_HEALTH_OK));
 }
 
-Ensure(SensorHealth, stays_ok_if_good_not_consecutive)
+Ensure(SensorHealth, stays_fault_if_good_not_consecutive)
 {
     GNC_HealthCfg_t cfg = {3U, 2U};
     GNC_Health_t health = {K_GNC_HEALTH_FAULT, 0U, 0U};

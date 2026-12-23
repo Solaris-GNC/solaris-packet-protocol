@@ -23,7 +23,7 @@ typedef struct
 
 typedef struct
 {
-    spp_uint8_t state;
+    GNC_HealthState_t state;
     spp_uint16_t failCount;
     spp_uint16_t goodCount;
 } GNC_Health_t;
