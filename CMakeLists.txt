@@ -41,6 +41,7 @@ set(SPP_CORE_SOURCES
     services/log/log.c
     util/crc.c
     hal/uart/uart.c
+    services/gnc/core/meas/sensorHealth.c
 )
 
 if(SPP_SERVICE_BMP390)
@@ -151,4 +152,5 @@ if(SPP_BUILD_TESTS)
     endfunction()
 
     spp_add_test_module(spp_test_sx1262 tests/services/test_sx1262.c tests/mocks.c)
+    spp_add_test_module(spp_test_sensorHealth tests/services/test_sensorHealth.c)
 endif()

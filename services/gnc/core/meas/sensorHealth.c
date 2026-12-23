@@ -36,7 +36,7 @@ SPP_RetVal_t SPP_SERVICES_GNC_healthUpdate(GNC_Health_t *p_health, GNC_HealthCfg
     {
         p_health->failCount++;
 
-        if (p_health->failCount >= p_cfg->mFail)
+        if (p_health->failCount >= p_cfg->nFail)
         {
             p_health->state = K_GNC_HEALTH_FAULT;
             p_health->failCount = 0U;

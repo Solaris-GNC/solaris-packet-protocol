@@ -34,6 +34,6 @@ typedef struct
 
 SPP_RetVal_t SPP_SERVICES_GNC_healthInit(GNC_Health_t *p_health);
 
-SPP_RetVal_t SPP_SERVICES_GNC_healthUpdate(GNC_Health_t *p_health, GNC_HealthCfg_t *p_cfg, spp_bool_t sampleGood)
+SPP_RetVal_t SPP_SERVICES_GNC_healthUpdate(GNC_Health_t *p_health, GNC_HealthCfg_t *p_cfg, spp_bool_t sampleGood);
 
 #endif /*SPP_GNC_SENSOR_HEALTH*/
