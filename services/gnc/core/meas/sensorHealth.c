@@ -24,6 +24,7 @@ SPP_RetVal_t SPP_SERVICES_GNC_healthUpdate(GNC_Health_t *p_health, GNC_HealthCfg
     if (sampleGood)
     {
         p_health->goodCount++;
+        p_health->failCount = 0U;
 
         if (p_health->goodCount >= p_cfg->mGood)
         {
@@ -35,6 +36,7 @@ SPP_RetVal_t SPP_SERVICES_GNC_healthUpdate(GNC_Health_t *p_health, GNC_HealthCfg
     else
     {
         p_health->failCount++;
+        p_health->goodCount = 0U;
 
         if (p_health->failCount >= p_cfg->nFail)
         {
